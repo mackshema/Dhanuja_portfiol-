@@ -1,0 +1,35 @@
+{
+  "name": "dhanukse-portfolio",
+  "version": "2.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal Portfolio of Dhanuja KSE — AI Engineer | Software Developer | Voice AI Enthusiast",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "portfolio",
+    "ai-engineer",
+    "software-engineer",
+    "voice-ai",
+    "machine-learning"
+  ],
+  "author": "Dhanuja KSE",
+  "license": "MIT",
+  "dependencies": {
+    "lucide-react": "^0.577.0",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.2.1",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.14",
+    "@vitejs/plugin-react": "^5.1.4",
+    "tailwindcss": "^4.2.1",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.1"
+  }
+}

@@ -1,0 +1,20 @@
+# Dependencies & build output
+node_modules/
+dist/
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Environment & local utilities
+.env
+.env.*
+server.js
+
+# Local reference & raw source asset copies (served cleanly from public/assets/)
+/awesome-design-md-main/
+/certificates/
+/dhanuja profile.png
+/resume.pdf
